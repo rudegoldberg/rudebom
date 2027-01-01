@@ -18,7 +18,8 @@ part is in.
 - Reference and slot shown when hovering a part on the board
 - Notes column
 - Export / import of slots and notes
-- Slots and ticks can be changed from a script while the page is open
+- Slots and ticks can be changed from a script while the page is open, e.g. by an AI agent taking
+  speech-to-text input while your hands are busy (speech-to-text not included)
 - Confirmation before ticking or clearing a whole column
 - Zoom, pan and split sizes kept across reloads
 
