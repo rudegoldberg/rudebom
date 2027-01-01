@@ -1,32 +1,28 @@
 # rudebom
 
-**[InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom), upgraded for building boards by hand.**
-
-iBOM shows you where every part goes. rudebom also knows where every part *is*: in a weekly pill organizer,
-slot B6. Load the box once, then keep your eyes on the board and tap one key per part.
+A set of enhancements to [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) (iBOM)
+for hand assembly. The largest is pillbox support: tracking which compartment of a 7x4 pill organizer each
+part is in.
 
 ![A BOM with bin slots, the pillbox panel and the board map](docs/rudebom.png)
 
-## What you get
+## Enhancements
 
-**A pillbox that knows your BOM**
+- Pillbox
+  - Bin column: assign a slot to each BOM row from the keyboard
+  - Panel showing the contents, quantity and status of each slot, up to six boxes
+  - Numpad stepping through parts in slot order, ticking each one Placed
+  - Large display of the current part's slot
+- Pin 1 / diode band / + pad flashes on the selected part
+- Placed parts shown in green on the board
+- Reference and slot shown when hovering a part on the board
+- Notes column
+- Export / import of slots and notes
+- Slots and ticks can be changed from a script while the page is open
+- Confirmation before ticking or clearing a whole column
+- Zoom, pan and split sizes kept across reloads
 
-- **Load it fast.** Two keys put a part in a slot, one key takes the next free slot.
-- **Place without hunting.** Numpad `Enter` marks a part placed and lights up the next: where it goes, and which slot it's in.
-- **Read it from the bench.** The current slot is shown in huge type.
-- **See the whole box.** A live map of what's in every slot, what's loaded and what's used up, for up to six boxes.
-
-**And a better iBOM around it**
-
-- **Polarity at a glance.** The pad that matters flashes: pin 1, the diode band, the + side.
-- **Progress on the board.** Placed parts turn green.
-- **Labels on hover.** Point at a part for its reference and slot.
-- **Notes on any row.** "Lost 2" goes where you'll see it.
-- **Backups.** Export and import slots and notes, with a reminder when you have unsaved changes.
-- **Scriptable.** Update slots and ticks in the open page from the command line.
-- **Fewer accidents.** It asks before ticking or clearing a whole column, and reloading keeps your view.
-
-It plugs into iBOM's own hooks, so the plugin stays untouched.
+Uses iBOM's user-file hooks; the plugin is not modified.
 
 ## Install
 
