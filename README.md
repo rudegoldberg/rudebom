@@ -7,6 +7,21 @@ Hooks into iBOM's supported user-file mechanism (`web/user.js`, `web/user.css`) 
 
 ![A BOM with bin slots, the pillbox panel and the board map](docs/rudebom.png)
 
+## What it adds to iBOM
+
+- **Bin column:** give each BOM row a pillbox slot with a few keystrokes, or jump to the next free one.
+- **Pillbox panel:** a map of the box showing what's in each slot, how many per board, and what's loaded or used up. Up to six boxes.
+- **Guided placing:** numpad `Enter` ticks the current part Placed and lights up the next one, slot by slot, nearest part first. `+` goes back.
+- **Big slot callout:** the highlighted part's slot, large enough to read from the bench.
+- **Polarity hint:** the pad where the mark goes flashes: pin 1 on chips, the band on diodes, + on polarised caps.
+- **Placed parts turn green** on the board.
+- **Board labels:** hover a part to see its reference and slot.
+- **Notes column:** free text per row, such as "lost 2".
+- **Export / Import** of slots and notes, with a reminder dot when there are changes you haven't exported.
+- **Live updates:** change slots and ticks in the open page from a script.
+- **Safer clicks:** asks before a double-click on a column title ticks or clears every row.
+- **View survives a reload:** zoom, pan and split sizes.
+
 ## Install
 
 rudebom is an add-on for [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom), a KiCad plugin.
