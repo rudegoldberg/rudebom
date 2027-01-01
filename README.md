@@ -1,18 +1,26 @@
 # rudebom
 
-Pillbox bin slots for the KiCad InteractiveHtmlBom (iBOM) plugin. When you pull parts out of their ESD
-bags you note which pillbox compartment they went into, and when placing you can see where to grab them.
+Hand-assembly enhancements for KiCad's [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) (iBOM).
 
-Hooks into iBOM's supported user-file mechanism (`web/user.js`, `web/user.css`) — no plugin changes.
+The big one is the pillbox: sort your parts into a cheap weekly pill organizer, and the BOM remembers which
+slot each one is in. Then it walks you through placing them, one part at a time. Around that are smaller
+things that help at the bench, like polarity hints, notes and placed parts turning green.
+
+It uses iBOM's own hooks for custom code, so the plugin itself isn't modified.
 
 ![A BOM with bin slots, the pillbox panel and the board map](docs/rudebom.png)
 
 ## What it adds to iBOM
 
+**The pillbox**
+
 - **Bin column:** give each BOM row a pillbox slot with a few keystrokes, or jump to the next free one.
 - **Pillbox panel:** a map of the box showing what's in each slot, how many per board, and what's loaded or used up. Up to six boxes.
 - **Guided placing:** numpad `Enter` ticks the current part Placed and lights up the next one, slot by slot, nearest part first. `+` goes back.
 - **Big slot callout:** the highlighted part's slot, large enough to read from the bench.
+
+**Everything else**
+
 - **Polarity hint:** the pad where the mark goes flashes: pin 1 on chips, the band on diodes, + on polarised caps.
 - **Placed parts turn green** on the board.
 - **Board labels:** hover a part to see its reference and slot.
@@ -24,7 +32,7 @@ Hooks into iBOM's supported user-file mechanism (`web/user.js`, `web/user.css`) 
 
 ## Install
 
-rudebom is an add-on for [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom), a KiCad plugin.
+iBOM is a KiCad plugin, and rudebom is an add-on to it, so you need both.
 
 1. In KiCad, open **Plugin and Content Manager** and install **Interactive Html Bom**.
 2. Get rudebom and link it into the plugin:
