@@ -11,8 +11,10 @@ part is in.
 - Pillbox
   - Bin column: assign a slot to each BOM row from the keyboard
   - Panel showing the contents, quantity and status of each slot, up to six boxes
-  - Numpad stepping through parts in slot order, ticking each one Placed
   - Large display of the current part's slot
+- One part at a time: iBOM highlights a whole BOM row (all 22 of a resistor), this steps through the
+  parts individually with a count (7/22). Numpad `Enter` ticks the part Placed and goes to the next,
+  `+` goes back. Follows pillbox slot order, nearest part first within a slot
 - Pin 1 / diode band / + pad flashes on the selected part
 - Placed parts shown in green on the board
 - Reference and slot shown when hovering a part on the board
