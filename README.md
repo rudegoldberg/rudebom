@@ -1,34 +1,32 @@
 # rudebom
 
-Hand-assembly enhancements for KiCad's [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) (iBOM).
+**[InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom), upgraded for building boards by hand.**
 
-The big one is the pillbox: sort your parts into a cheap weekly pill organizer, and the BOM remembers which
-slot each one is in. Then it walks you through placing them, one part at a time. Around that are smaller
-things that help at the bench, like polarity hints, notes and placed parts turning green.
-
-It uses iBOM's own hooks for custom code, so the plugin itself isn't modified.
+iBOM shows you where every part goes. rudebom also knows where every part *is*: in a weekly pill organizer,
+slot B6. Load the box once, then keep your eyes on the board and tap one key per part.
 
 ![A BOM with bin slots, the pillbox panel and the board map](docs/rudebom.png)
 
-## What it adds to iBOM
+## What you get
 
-**The pillbox**
+**A pillbox that knows your BOM**
 
-- **Bin column:** give each BOM row a pillbox slot with a few keystrokes, or jump to the next free one.
-- **Pillbox panel:** a map of the box showing what's in each slot, how many per board, and what's loaded or used up. Up to six boxes.
-- **Guided placing:** numpad `Enter` ticks the current part Placed and lights up the next one, slot by slot, nearest part first. `+` goes back.
-- **Big slot callout:** the highlighted part's slot, large enough to read from the bench.
+- **Load it fast.** Two keys put a part in a slot, one key takes the next free slot.
+- **Place without hunting.** Numpad `Enter` marks a part placed and lights up the next: where it goes, and which slot it's in.
+- **Read it from the bench.** The current slot is shown in huge type.
+- **See the whole box.** A live map of what's in every slot, what's loaded and what's used up, for up to six boxes.
 
-**Everything else**
+**And a better iBOM around it**
 
-- **Polarity hint:** the pad where the mark goes flashes: pin 1 on chips, the band on diodes, + on polarised caps.
-- **Placed parts turn green** on the board.
-- **Board labels:** hover a part to see its reference and slot.
-- **Notes column:** free text per row, such as "lost 2".
-- **Export / Import** of slots and notes, with a reminder dot when there are changes you haven't exported.
-- **Live updates:** change slots and ticks in the open page from a script.
-- **Safer clicks:** asks before a double-click on a column title ticks or clears every row.
-- **View survives a reload:** zoom, pan and split sizes.
+- **Polarity at a glance.** The pad that matters flashes: pin 1, the diode band, the + side.
+- **Progress on the board.** Placed parts turn green.
+- **Labels on hover.** Point at a part for its reference and slot.
+- **Notes on any row.** "Lost 2" goes where you'll see it.
+- **Backups.** Export and import slots and notes, with a reminder when you have unsaved changes.
+- **Scriptable.** Update slots and ticks in the open page from the command line.
+- **Fewer accidents.** It asks before ticking or clearing a whole column, and reloading keeps your view.
+
+It plugs into iBOM's own hooks, so the plugin stays untouched.
 
 ## Install
 
